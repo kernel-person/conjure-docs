@@ -1,0 +1,39 @@
+site_name: Conjure
+site_description: Player and administrator documentation for the Conjure Minecraft plugin.
+site_url: https://kernel-person.github.io/conjure-docs/
+repo_url: https://github.com/kernel-person/conjure-docs
+repo_name: kernel-person/conjure-docs
+
+theme:
+  name: material
+  language: en
+  palette:
+    - scheme: slate
+      primary: deep orange
+      accent: orange
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - Home: index.md
+  - Getting Started: getting-started.md
+  - Commands: commands.md
+  - Item Minting: item-minting.md
+  - Admin Configuration: admin-configuration.md
+  - Permissions: permissions.md

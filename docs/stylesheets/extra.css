@@ -1,0 +1,8 @@
+:root {
+  --md-primary-fg-color: #f97316;
+  --md-accent-fg-color: #fb923c;
+}
+
+.md-header {
+  background: linear-gradient(90deg, #9a3412, #ea580c);
+}
